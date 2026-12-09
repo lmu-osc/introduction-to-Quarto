@@ -1,8 +1,6 @@
 # Begin Project
 project:
   type: tutorial-template
-  # FYI: the tutorial-template project type is defined in the lmu-osc/tutorial-template extension
-  brand: brand.yml
   resources:
     - "gt.html"
     - "lib"
