@@ -6,8 +6,8 @@ citation:
   title: "Introduction to Quarto"
   container-title: "LMU Open Science Center"
   url: https://lmu-osc.github.io/introduction-to-Quarto/
-  doi: "DOI HERE"
-  version: 0.2.1
+  doi: "https://doi.org/10.5281/zenodo.25012018"
+  version: "2"
 author:
   - name: Florian Pargent
     affiliation:

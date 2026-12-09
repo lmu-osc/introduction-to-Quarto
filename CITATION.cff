@@ -14,9 +14,9 @@ authors:
     orcid: "https://orcid.org/0000-0002-3504-5837"
     affiliation: "Ludwig-Maximilians-Universität München"
 title: "Introduction to Quarto"
-version: "0.2.1"
+version: "0.2.2"
 date-released: "2024-06-03"
-# doi: "DOI_HERE_AFTER_GENERATED"
+doi: "10.5281/zenodo.25012018"
 repository-code: "https://github.com/lmu-osc/introduction-to-Quarto"
 url: "https://lmu-osc.github.io/introduction-to-Quarto/"
 preferred-citation:
@@ -32,7 +32,7 @@ preferred-citation:
       orcid: "https://orcid.org/0000-0002-3504-5837"
   title: "Introduction to Quarto"
   year: 2024
-  doi: "10.1000/182"
+  doi: "10.5281/zenodo.25012018"
   publisher:
     name: "LMU Open Science Center"
   repository-code: "https://github.com/lmu-osc/introduction-to-Quarto"
