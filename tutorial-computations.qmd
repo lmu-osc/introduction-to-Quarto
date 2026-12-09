@@ -31,7 +31,21 @@ Now you can start the second tutorial at <https://quarto.org/docs/get-started/co
   plot(1)
   ```
 
-- [Code Linking](https://quarto.org/docs/get-started/computations/rstudio.html#code-linking) (`code-link: true`) only works if you manually install the R packages *downlit* and *xml2*.
+- [Code Linking](https://quarto.org/docs/get-started/computations/rstudio.html#code-linking) (`code-link: true`) only works if you manually install the R packages *downlit* and *xml2* and load them in your document:
+
+  ::: {.callout-warning title="Code linking can be blocked"}
+  Add `library(downlit)` and `library(xml2)` in a code chunk that is visible in your document, together with any package whose functions you want to link to:
+
+  ```{r}
+  library(downlit)
+  library(xml2)
+  library(ggplot2)
+  ```
+
+  If a function is not linked, its package was probably loaded in a chunk that is hidden in the output.[^code-linking-footnote]
+  
+  [^code-linking-footnote]: Code linking only works for functions of a package that is explicitly called with `library()` in a chunk whose code appears in the rendered document. Loading a package in a chunk with `#| echo: false` or `#| include: false` is therefore not enough: in that case functions like `ggplot2`'s `geom_point()` are not linked. 
+  :::
 
 - The tutorial discusses yaml options (e.g. `df-print: paged`) on how to display [Data Frames](https://quarto.org/docs/get-started/computations/rstudio.html#data-frames) but does not actually print any data.frame in the *.qmd* document. You can add the following chunk to test the different `df-print` options:
   ```{r}
